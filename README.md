@@ -2,8 +2,8 @@
 
 ## 1. Project Overview
 - **Project Name:** CloudWise
-- **Student Name:** SATWIK JAISWAL
-- **University Roll Number:** 2500320101017
+- **Student Name:** SARTHAK RAJPUT
+- **University Roll Number:** 2500320101011
 - **Problem Chosen:** Problem 2 — CloudWise (Cloud Hackathon 2026)
 - **Summary:** Cloud service-model, deployment-model, monthly cost, and 24-hour elasticity advisor for ABES startups.
 
@@ -114,7 +114,7 @@ Accepts `{ "description": "..." }` and returns structured workload fields for au
 ## 7. Important Links
 - **Live Demo:** https://cloudwise-pi-eight.vercel.app/
 - **Health Endpoint:** https://cloudwise-pi-eight.vercel.app/health
-- **GitHub Repository:** https://github.com/SatwikJaiswal-git/CLOUDWISE
+- **GitHub Repository:** https://github.com/sarthakrajput9548-bit/Cloud-Computing.git
 - **Demo Video (2–3 min):** `https://YOUR_UNLISTED_VIDEO_LINK`
 
 ## 8. Declaration
